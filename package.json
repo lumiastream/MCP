@@ -51,7 +51,7 @@
 		"type": "git",
 		"url": "git+https://github.com/lumiastream/mcp.git"
 	},
-	"homepage": "https://dev.lumiastream.com/docs/mcp/setup",
+	"homepage": "https://docs.lumiastream.com/mcp/setup",
 	"bugs": {
 		"url": "https://github.com/lumiastream/mcp/issues"
 	},
