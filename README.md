@@ -94,7 +94,7 @@ Once published, point your client at it via `npx`:
 }
 ```
 
-Step-by-step instructions for each client (Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, Gemini CLI) are in the [setup guide](https://dev.lumiastream.com/docs/mcp/setup).
+Step-by-step instructions for each client (Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, Gemini CLI) are in the [setup guide](https://docs.lumiastream.com/mcp/setup).
 
 ### Local development
 
@@ -130,7 +130,7 @@ LUMIA_TOKEN=your_token_here npm run smoke
 
 ## Adding a tool
 
-Each `type` in the Lumia [Send API](https://dev.lumiastream.com/docs/rest) maps to a tool. To add one:
+Each `type` in the Lumia [Send API](https://docs.lumiastream.com/rest/quickstart) maps to a tool. To add one:
 
 1. Create `src/tools/<name>.ts` exporting `register<Name>(server, client)` — copy an existing file.
 2. Define the `inputSchema` (zod) and map inputs to `client.send('<type>', params)`.
